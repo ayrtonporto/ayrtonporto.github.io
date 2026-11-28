@@ -10,15 +10,15 @@
   <meta property="og:description" content="Formal methods, autoformalization, verifier-backed evaluation, and applied verification.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ayrtonporto.github.io/">
-  <meta property="og:image" content="https://ayrtonporto.github.io/assets/congress_photo.jpg">
+  <meta property="og:image" content="https://ayrtonporto.github.io/assets/profile_photo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=237509f">
+  <link rel="stylesheet" href="portfolio.css?v=home-2">
   <link rel="icon" type="image/png" href="assets/ap_logo.png">
-  <script src="portfolio.js?v=237509f" defer></script>
+  <script src="portfolio.js?v=home-2" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#content">Skip to content</a>
   <div class="cursor-field" aria-hidden="true"></div>
   <div class="state-index" aria-hidden="true">
@@ -32,8 +32,9 @@
     </a>
     <nav aria-label="Primary navigation">
       <a href="#work">Work</a>
-      <a href="work/index.html">All projects</a>
+      <a href="work/index.html">Projects</a>
       <a href="profile.html">Profile</a>
+      <a href="contact.html">Contact</a>
       <a class="nav-file" href="assets/cv_ayrton_porto.pdf">CV.pdf</a>
     </nav>
   </header>
@@ -45,36 +46,34 @@
         <h1>Ayrton Porto</h1>
         <p class="role">Mathematician and Research Engineer</p>
         <div class="mana-spectrum" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <p class="intro">I work on formal methods, autoformalization, verifier-backed evaluation, and applied verification.</p>
+        <p class="intro">I work on formal methods, autoformalization, and applied verification.</p>
         <div class="hero-links">
           <a href="#work">Selected work</a>
-          <a href="https://arxiv.org/abs/2608.14669">AViD preprint</a>
-          <a href="mailto:ayrporto@gmail.com">ayrporto@gmail.com</a>
+          <a href="profile.html">Profile</a>
+          <a href="contact.html">Contact</a>
+          <a href="assets/cv_ayrton_porto.pdf">CV</a>
         </div>
       </div>
 
       <div class="hero-stage tilt-card" data-tilt-strength="4">
         <div class="stage-surface">
-          <img src="assets/congress_photo.jpg" alt="Ayrton Porto presenting the AViD Journal poster at a conference">
+          <img src="assets/profile_photo.jpg" alt="Portrait of Ayrton Porto">
           <div class="stage-caption">
-            <span>AViD Journal poster presentation</span>
-            <span>Buenos Aires · 2025</span>
-          </div>
-          <div class="verification-route" aria-hidden="true">
-            <span>statement</span><i>→</i><span>formal artifact</span><i>→</i><span>kernel / solver</span><i>→</i><span>evidence</span>
+            <span>Ayrton Porto</span>
+            <span>Mathematics · Formal methods</span>
           </div>
         </div>
       </div>
     </section>
 
     <section class="focus-band reveal" aria-label="Current areas">
-      <span>Lean 4</span><b>⊢</b><span>Coq / Rocq</span><b>↔</b><span>Z3</span><b>∧</b><span>Python</span><b>→</b><span>Solidity + Rust</span>
+      <span>Formal methods</span><b>·</b><span>Autoformalization</span><b>·</b><span>Lean 4</span><b>·</b><span>Coq / Rocq</span><b>·</b><span>Applied verification</span>
     </section>
 
     <section class="work-section" id="work" data-index-section="work">
       <div class="section-head reveal">
         <div><p class="section-code">02 / SELECTED WORK</p><h2>Projects</h2></div>
-        <p>Move across the projects to open their technical context and related pages.</p>
+        <p>Each project page collects its technical context, artifacts, and public links.</p>
       </div>
 
       <div class="project-deck" data-project-deck>
@@ -87,7 +86,7 @@
               <p>Formalization of mathematical papers in Lean 4 and novelty assessment against formal and informal corpora.</p>
               <div class="project-details">
                 <p class="detail-label">Pages</p>
-                <div class="page-links"><a href="work/index.html#avid">Overview</a><a href="work/index.html#avid">Pipeline</a><a href="work/index.html#avid">Evaluation</a><a href="https://arxiv.org/abs/2608.14669">Publication</a></div>
+                <div class="page-links"><a href="project_avid.html">Project page</a><a href="https://avidjournal.com.ar/">Website</a><a href="https://arxiv.org/abs/2608.14669">Preprint</a></div>
               </div>
             </div>
           </div>
@@ -102,7 +101,7 @@
               <div class="project-meta"><span>Apart Research</span><span>2026</span></div>
               <h3>BabelBench</h3>
               <p>Cross-paradigm proof translation evaluated with the target verifiers and solver-backed fidelity checks.</p>
-              <div class="project-details"><p class="detail-label">Pages</p><div class="page-links"><a href="work/index.html#babelbench">Overview</a><a href="work/index.html#babelbench">Benchmark design</a><a href="work/index.html#babelbench">Evaluation</a></div></div>
+              <div class="project-details"><p class="detail-label">Details</p><div class="page-links"><a href="project_babelbench.html">Project page</a><a href="work/index.html#babelbench">All projects</a></div></div>
             </div>
           </div>
         </article>
@@ -116,7 +115,7 @@
               <div class="project-meta"><span>Applied verification</span><span>2026</span></div>
               <h3>Solidity and Rust</h3>
               <p>Executable specifications and solver obligations for a confidential commercial engagement.</p>
-              <div class="project-details"><p class="detail-label">Case study</p><div class="page-links"><a href="work/index.html#applied">Scope</a><a href="work/index.html#applied">Tooling</a><a href="work/index.html#applied">Method</a></div></div>
+              <div class="project-details"><p class="detail-label">Case study</p><div class="page-links"><a href="project_applied_verification.html">Project page</a><a href="work/index.html#applied">All projects</a></div></div>
             </div>
           </div>
         </article>
@@ -139,7 +138,7 @@
               <div class="project-meta"><span>Formalization</span><span>Active</span></div>
               <h3>State-Based Axioms</h3>
               <p>A dependency-first formal model of a large, versioned, cross-referenced rules system.</p>
-              <div class="project-details"><p class="detail-label">Pages</p><div class="page-links"><a href="work/index.html#state">Overview</a><a href="work/index.html#state">Rule graph</a><a href="work/index.html#state">Formal model</a></div></div>
+              <div class="project-details"><p class="detail-label">Details</p><div class="page-links"><a href="project_state_axioms.html">Project page</a><a href="work/index.html#state">All projects</a></div></div>
             </div>
           </div>
         </article>
@@ -151,7 +150,7 @@
               <div class="project-meta"><span>Data product</span><span>250+ decklists</span></div>
               <h3>ManaProof</h3>
               <p>Supplier inventory, demand matching, deck generation, and a Supabase-backed operational application.</p>
-              <div class="project-details"><p class="detail-label">Pages</p><div class="page-links"><a href="work/index.html#manaproof">Product</a><a href="work/index.html#manaproof">Pipeline</a><a href="work/index.html#manaproof">Application</a></div></div>
+              <div class="project-details"><p class="detail-label">Details</p><div class="page-links"><a href="project_mtg.html">Project page</a><a href="https://github.com/ayrtonporto/manaproof">GitHub</a></div></div>
             </div>
           </div>
         </article>
@@ -169,10 +168,10 @@
 
     <section class="about-section reveal" id="about" data-index-section="current">
       <div><p class="section-code">04 / CURRENT</p><h2>Research and engineering</h2></div>
-      <div class="about-columns"><p>Apart Research Fellow. Researcher at Nodo Serrano. Research Engineer for AViD Journal. Teaching Assistant at UNICEN.</p><p>Five-year Licenciatura in Mathematical Sciences, UNICEN. GPA 9.41/10.</p></div>
+      <div class="about-columns"><p>Apart Research Fellow. Researcher at Nodo Serrano. Research Engineer for AViD Journal. Teaching Assistant at UNICEN.</p><p>Five-year Licenciatura in Mathematical Sciences, UNICEN. GPA 9.41/10. <a class="inline-link" href="profile.html">Full profile</a></p></div>
     </section>
   </main>
 
-  <footer><span>Ayrton Porto · 2026</span><div><a href="https://github.com/ayrtonporto">GitHub</a><a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a><a href="https://x.com/AyrPorto">X</a><a href="mailto:ayrporto@gmail.com">Email</a></div></footer>
+  <footer><span>Ayrton Porto · 2026</span><div><a href="https://github.com/ayrtonporto">GitHub</a><a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a><a href="https://x.com/AyrPorto">X</a><a href="contact.html">Contact</a></div></footer>
 </body>
 </html>
