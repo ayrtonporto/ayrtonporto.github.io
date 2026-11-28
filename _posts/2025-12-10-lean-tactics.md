@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "Automating Duality Proofs in Lean 4"
 date: 2025-12-10
 categories: [LEAN]

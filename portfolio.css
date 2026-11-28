@@ -160,6 +160,7 @@ p { margin: 0; }
 .mtg-rule-display:hover img:nth-child(1) { filter: saturate(1); transform: rotate(-13deg) translate(-5px, 2px); }.mtg-rule-display:hover img:nth-child(2) { transform: translateY(-24px); }.mtg-rule-display:hover img:nth-child(3) { filter: saturate(1); transform: rotate(13deg) translate(5px, 2px); }
 
 .visual-links { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); }
+.project-index .visual-links { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .visual-link { background: var(--surface); border: 1px solid var(--line); display: grid; grid-template-columns: 110px 1fr; min-height: 120px; overflow: hidden; transition: border-color .25s ease, transform .25s ease; }
 .visual-link:hover { border-color: var(--gold); transform: translateY(-6px); }
 .visual-link img, .symbol-art { height: 100%; object-fit: cover; width: 110px; }
@@ -191,7 +192,8 @@ footer { align-items: center; color: var(--muted); display: flex; font: .7rem va
 .home-page .project-deck { min-height: 555px; }
 .home-page .about-section { gap: 2rem; }
 
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }.reveal.is-visible { opacity: 1; transform: none; }
+.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 980px) {
   .state-index { display: none; }

@@ -5,12 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Más allá de pyEDHREC | Ayrton Porto</title>
+    <meta name="description" content="Análisis de metajuego e inventario para construir mazos de Commander a partir de stock disponible.">
+    <link rel="canonical" href="https://ayrtonporto.github.io/article_mtg_edhrec.html">
+    <meta name="theme-color" content="#070a0f">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Más allá de pyEDHREC | Ayrton Porto">
+    <meta property="og:description" content="Análisis de metajuego e inventario para construir mazos de Commander.">
+    <meta property="og:url" content="https://ayrtonporto.github.io/article_mtg_edhrec.html">
+    <meta property="og:image" content="https://ayrtonporto.github.io/assets/mtg_graph.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="site-shell.css?v=1">
     <link rel="icon" type="image/png" href="assets/ap_logo.png">
     <style>
         /* Article Specific Styles for Dark Mode Adaptation */
@@ -244,26 +253,21 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <header>
-        <div class="container header-content">
-            <a href="index.html" class="logo"><img src="assets/ap_logo.png" alt="AP.log" class="logo-img"></a>
-            <nav>
-                <a href="profile.html">/profile</a>
-                <div class="dropdown">
-                    <button class="dropbtn">/projects ▾</button>
-                    <div class="dropdown-content">
-                        <a href="project_avid.html">AVID Journal</a>
-                        <a href="project_math.html">Math &amp; Lean 4</a>
-                        <a href="project_mtg.html">ManaProof</a>
-                    </div>
-                </div>
-                <a href="contact.html">/contact</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html"><img src="assets/ap_logo.png" alt=""><span>Ayrton Porto</span></a>
+            <nav class="site-nav" aria-label="Navegación principal">
+                <a href="work/index.html" aria-current="page">Work</a>
+                <a href="profile.html">Profile</a>
+                <a href="contact.html">Contact</a>
+                <a class="nav-cv" href="assets/cv_ayrton_porto.pdf">CV.pdf</a>
             </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main class="container" id="main">
 
         <a href="project_mtg.html" class="mono" style="font-size: 0.8rem; margin-bottom: 1rem; display: block;">&lt;
             ./cd .. (Back to Project)</a>
@@ -571,20 +575,7 @@
 
     </main>
 
-    <footer>
-        <div class="container" style="text-align: center;">
-            <p style="margin-bottom: 0.5rem;">
-                        <a href="https://github.com/ayrtonporto" target="_blank">[GitHub]</a>
-        &nbsp;&nbsp;
-        <a href="https://x.com/AyrPorto" target="_blank">[Twitter]</a>
-        &nbsp;&nbsp;
-        <a href="https://www.linkedin.com/in/ayrporto/" target="_blank">[LinkedIn]</a>
-        &nbsp;&nbsp;
-        <a href="mailto:ayrporto@gmail.com">[Email]</a>
-            </p>
-            <p class="mono">EOF | &copy; 2026 Ayrton Porto</p>
-        </div>
-    </footer>
+    <footer class="site-footer"><div class="footer-wrap"><span>&copy; 2026 Ayrton Porto</span><div class="footer-links"><a href="work/index.html">Work</a><a href="https://github.com/ayrtonporto">GitHub</a><a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a><a href="https://x.com/AyrPorto">X</a><a href="contact.html">Contact</a></div></div></footer>
 
 </body>
 

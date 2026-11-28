@@ -1,30 +1,91 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Selected work | Ayrton Porto</title>
   <meta name="description" content="Research systems, formal models, applied verification, and data products by Ayrton Porto.">
+  <link rel="canonical" href="https://ayrtonporto.github.io/work/">
   <meta name="theme-color" content="#070a0f">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../portfolio.css?v=237509f"><script src="../portfolio.js?v=237509f" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selected work | Ayrton Porto">
+  <meta property="og:description" content="Formal methods, verifier-backed AI, applied verification, and mathematical research.">
+  <meta property="og:url" content="https://ayrtonporto.github.io/work/">
+  <meta property="og:image" content="https://ayrtonporto.github.io/assets/avid_poster.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../portfolio.css?v=work-2">
+  <link rel="stylesheet" href="../site-shell.css?v=1">
+  <link rel="icon" type="image/png" href="../assets/ap_logo.png">
+  <script src="../portfolio.js?v=work-2" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a><div class="cursor-field" aria-hidden="true"></div>
-  <header class="topbar"><a class="identity" href="../index.html"><img src="../assets/ap_logo.png" alt=""><span>Ayrton Porto</span></a><nav aria-label="Primary navigation"><a href="../index.html">Home</a><a href="index.html">Projects</a><a href="../profile.html">Profile</a><a class="nav-file" href="../assets/cv_ayrton_porto.pdf">CV.pdf</a></nav></header>
+<body class="project-index">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="cursor-field" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="../index.html"><img src="../assets/ap_logo.png" alt=""><span>Ayrton Porto</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Work</a>
+        <a href="../profile.html">Profile</a>
+        <a href="../contact.html">Contact</a>
+        <a class="nav-cv" href="../assets/cv_ayrton_porto.pdf">CV.pdf</a>
+      </nav>
+    </div>
+  </header>
+
   <main id="content">
-    <section class="reveal"><p class="section-code">PROJECT INDEX</p><h1>Work</h1><p class="intro">Research systems, formal models, applied verification, and data products, organized around the artifacts available for each project.</p></section>
+    <section class="reveal">
+      <p class="section-code">PROJECT INDEX</p>
+      <h1>Work</h1>
+      <p class="intro">Research systems, formal models, applied verification, and data products. Each entry leads to a complete project page and, when available, public evidence.</p>
+    </section>
 
-    <section class="reveal" id="avid"><div class="section-head"><div><p class="section-code">01 / AVID JOURNAL</p><h2>Four pages</h2></div><p>Most complete public project, with a deployed system, poster, repository, and preprint.</p></div><div class="visual-links"><a class="visual-link" href="#avid"><img src="../assets/avid_poster.png" alt="AViD poster"><span><b>Overview</b><small>Problem, contribution, status, principal links</small></span></a><a class="visual-link" href="#avid"><div class="symbol-art">TeX → Lean</div><span><b>Pipeline</b><small>Ingestion, extraction, formalization, verification</small></span></a><a class="visual-link" href="#avid"><div class="symbol-art">D1 · D2 · D3</div><span><b>Evaluation</b><small>Existence, non-triviality, proof distance</small></span></a></div></section>
+    <section class="reveal" id="avid">
+      <div class="section-head"><div><p class="section-code">01 / RESEARCH SYSTEM</p><h2>AViD Journal</h2></div><p>Formalization of mathematical papers in Lean 4 and verifier-backed novelty assessment.</p></div>
+      <div class="visual-links">
+        <a class="visual-link" href="../project_avid.html"><img src="../assets/avid_poster.png" alt="AViD Journal poster"><span><b>Project page</b><small>Problem, pipeline, evaluation, and status</small></span></a>
+        <a class="visual-link" href="https://avidjournal.com.ar/"><div class="symbol-art" aria-hidden="true">AViD</div><span><b>Live system</b><small>avidjournal.com.ar</small></span></a>
+        <a class="visual-link" href="https://arxiv.org/abs/2608.14669"><div class="symbol-art" aria-hidden="true">arXiv</div><span><b>Preprint</b><small>arXiv:2608.14669</small></span></a>
+      </div>
+    </section>
 
-    <section class="reveal" id="babelbench"><div class="section-head"><div><p class="section-code">02 / BABELBENCH</p><h2>Two pages</h2></div><p>Enough room for the research question and benchmark design without pretending that a public release already exists.</p></div><div class="visual-links"><a class="visual-link" href="#babelbench"><div class="symbol-art">L ↔ R</div><span><b>Overview</b><small>Research question, systems, current status</small></span></a><a class="visual-link" href="#babelbench"><div class="symbol-art">φ ≡ ψ ?</div><span><b>Benchmark design</b><small>Validity, round trips, solver checks, limitations</small></span></a></div></section>
+    <section class="reveal" id="babelbench">
+      <div class="section-head"><div><p class="section-code">02 / RESEARCH</p><h2>BabelBench</h2></div><p>Cross-paradigm proof translation evaluated through target verifiers and solver-backed fidelity checks.</p></div>
+      <div class="visual-links"><a class="visual-link" href="../project_babelbench.html"><div class="symbol-art" aria-hidden="true">L ↔ R</div><span><b>Project page</b><small>Research question, benchmark design, and limitations</small></span></a></div>
+    </section>
 
-    <section class="reveal" id="applied"><div class="section-head"><div><p class="section-code">03 / APPLIED VERIFICATION</p><h2>One case study</h2></div><p>A single detailed page is more credible than artificial subdivisions when the implementation and client are confidential.</p></div><div class="visual-links"><a class="visual-link" href="#applied"><div class="symbol-art">spec ⊢ property</div><span><b>Case study</b><small>Scope, workflow, tools, confidentiality boundary</small></span></a></div></section>
+    <section class="reveal" id="applied">
+      <div class="section-head"><div><p class="section-code">03 / APPLIED VERIFICATION</p><h2>Solidity and Rust</h2></div><p>A public account of the workflow and tools used in a confidential commercial engagement.</p></div>
+      <div class="visual-links"><a class="visual-link" href="../project_applied_verification.html"><div class="symbol-art" aria-hidden="true">spec ⊢ property</div><span><b>Case study</b><small>Scope, workflow, tools, and confidentiality boundary</small></span></a></div>
+    </section>
 
-    <section class="reveal" id="state"><div class="section-head"><div><p class="section-code">04 / STATE-BASED AXIOMS</p><h2>Two pages</h2></div><p>A versioned rules corpus represented through dependencies, state, transitions, and candidate properties.</p></div><div class="mtg-rule-display" aria-label="Examples from the rules corpus"><img src="../assets/mtg_card_intro.png" alt="Thought Vessel"><img src="../assets/mtg_card_clustering.png" alt="Mycosynth Lattice"><img src="../assets/mtg_card_future.png" alt="Door to Nothingness"></div><div class="visual-links"><a class="visual-link" href="#state"><img src="../assets/mtg_graph.png" alt="Graph derived from Magic: The Gathering card data"><span><b>Overview</b><small>Corpus, motivation, versions, project boundary</small></span></a><a class="visual-link" href="#state"><div class="symbol-art">G = (R, E)</div><span><b>Formal model</b><small>Dependencies, state, transitions, candidate properties</small></span></a></div></section>
+    <section class="reveal" id="state">
+      <div class="section-head"><div><p class="section-code">04 / FORMAL MODEL</p><h2>State-Based Axioms</h2></div><p>A dependency-first formal model of a large, versioned, cross-referenced rules system.</p></div>
+      <div class="mtg-rule-display" aria-label="Examples from the rules corpus"><img src="../assets/mtg_card_intro.png" alt="Thought Vessel"><img src="../assets/mtg_card_clustering.png" alt="Mycosynth Lattice"><img src="../assets/mtg_card_future.png" alt="Door to Nothingness"></div>
+      <div class="visual-links"><a class="visual-link" href="../project_state_axioms.html"><img src="../assets/mtg_graph.png" alt="Graph derived from Magic: The Gathering card data"><span><b>Project page</b><small>Corpus, dependencies, state, transitions, and project boundary</small></span></a></div>
+    </section>
 
-    <section class="reveal" id="manaproof"><div class="section-head"><div><p class="section-code">05 / MANAPROOF</p><h2>Three pages</h2></div><p>This section needs screenshots of the actual scanner, application, generated lists, and physical products.</p></div><div class="visual-links"><a class="visual-link" href="#manaproof"><img src="../assets/manaproof_logo.jpeg" alt="ManaProof logo"><span><b>Product</b><small>Problem, audience, evidence, public links</small></span></a><a class="visual-link" href="#manaproof"><div class="symbol-art">stock → deck</div><span><b>Pipeline</b><small>Inventory, demand, conflicts, completion</small></span></a><a class="visual-link" href="#manaproof"><div class="symbol-art">IMAGE NEEDED</div><span><b>Application</b><small>Scanner, Supabase interface, operational workflow</small></span></a></div></section>
+    <section class="reveal" id="manaproof">
+      <div class="section-head"><div><p class="section-code">05 / DATA PRODUCT</p><h2>ManaProof</h2></div><p>Supplier inventory, demand matching, deck generation, and a Supabase-backed operational application.</p></div>
+      <div class="visual-links">
+        <a class="visual-link" href="../project_mtg.html"><img src="../assets/manaproof_logo.jpeg" alt="ManaProof logo"><span><b>Project page</b><small>Product, pipeline, architecture, and evidence</small></span></a>
+        <a class="visual-link" href="https://github.com/ayrtonporto/manaproof"><div class="symbol-art" aria-hidden="true">git</div><span><b>Repository</b><small>Code and documentation</small></span></a>
+        <a class="visual-link" href="../article_mtg_edhrec.html"><div class="symbol-art" aria-hidden="true">EDH</div><span><b>Technical article</b><small>Inventory-aware metagame analysis</small></span></a>
+      </div>
+    </section>
+
+    <section class="reveal" id="mathematics">
+      <div class="section-head"><div><p class="section-code">06 / MATHEMATICS</p><h2>Distributive lattice duality</h2></div><p>Licenciatura research on dualities for bounded distributive lattices with normal operators, with ongoing Lean 4 formalization.</p></div>
+      <div class="visual-links">
+        <a class="visual-link" href="../project_math.html"><div class="symbol-art" aria-hidden="true">L ↔ X</div><span><b>Research page</b><small>Mathematical background and formalization direction</small></span></a>
+        <a class="visual-link" href="../assets/thesis_ayrton_porto.pdf"><div class="symbol-art" aria-hidden="true">PDF</div><span><b>Licenciatura thesis</b><small>Read the complete thesis</small></span></a>
+      </div>
+    </section>
   </main>
-  <footer><span>Ayrton Porto · Selected work</span><div><a href="../index.html">Home</a><a href="mailto:ayrporto@gmail.com">Email</a></div></footer>
+
+  <footer class="site-footer"><div class="footer-wrap"><span>© 2026 Ayrton Porto</span><div class="footer-links"><a href="../index.html">Home</a><a href="https://github.com/ayrtonporto">GitHub</a><a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a><a href="https://x.com/AyrPorto">X</a><a href="../contact.html">Contact</a></div></div></footer>
 </body>
 </html>
-

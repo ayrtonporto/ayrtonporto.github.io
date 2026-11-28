@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "Cluster Analysis of the Legacy Metagame"
 date: 2025-12-20
 categories: [MTG]
