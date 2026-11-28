@@ -1,3 +1,6 @@
 permalink: /:categories/:title/
 markdown: kramdown
 highlighter: rouge
+title: Ayrton Porto
+description: Research engineer in formal methods, verifier-backed AI, and autoformalization.
+url: https://ayrtonporto.github.io

@@ -1,6 +1,8 @@
-# Ayrton Porto – Página Personal
+# Ayrton Porto | Personal website
 
-Sitio personal con información sobre mis intereses académicos, proyectos en teoría de tipos, proof checking y lógica algebraica.
+Portfolio for my work in formal methods, verifier-backed AI, autoformalization, and applied verification.
 
-📍 https://ayrtonporto.github.io  
-📧 ayrporto@gmail.com
+The site is plain HTML and CSS, published through GitHub Pages.
+
+- Website: https://ayrtonporto.github.io
+- Contact: ayrporto@gmail.com

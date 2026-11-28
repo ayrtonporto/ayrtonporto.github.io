@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>State-Based Axioms | Ayrton Porto</title>
+  <meta name="description" content="State-Based Axioms formalizes the Magic: The Gathering Comprehensive Rules as a dependency-aware state-transition system.">
+  <link rel="canonical" href="https://ayrtonporto.github.io/project_state_axioms.html"><meta name="theme-color" content="#090d12">
+  <meta property="og:type" content="article"><meta property="og:title" content="State-Based Axioms"><meta property="og:description" content="Formalizing a large, versioned, and densely cross-referenced rule system."><meta property="og:url" content="https://ayrtonporto.github.io/project_state_axioms.html"><meta property="og:image" content="https://ayrtonporto.github.io/assets/ap_logo.png">
+  <meta name="twitter:card" content="summary"><meta name="twitter:title" content="State-Based Axioms"><meta name="twitter:description" content="Formalizing a large, versioned, and densely cross-referenced rule system."><meta name="twitter:image" content="https://ayrtonporto.github.io/assets/ap_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="main.css"><link rel="icon" type="image/png" href="assets/ap_logo.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><img src="assets/ap_logo.png" alt=""><span>ayrton.porto</span></a><nav class="site-nav" aria-label="Primary navigation"><a href="profile.html">Profile</a><a href="index.html#projects" aria-current="page">Projects</a><a href="contact.html">Contact</a><a class="nav-cv" href="assets/cv_ayrton_porto.pdf">CV</a></nav></div></header>
+  <main id="main"><div class="container">
+    <section class="page-hero"><p class="eyebrow">Active formalization project</p><h1>State-Based Axioms</h1><p class="page-lead">Formalizing the Magic: The Gathering Comprehensive Rules as a versioned, dependency-aware state-transition system.</p><div class="stack-grid"><span>Formal semantics</span><span>Dependency graphs</span><span>State transitions</span><span>Rule consistency</span></div></section>
+
+    <section aria-labelledby="why-title"><div class="section-heading"><div><p class="eyebrow">Why this rule system</p><h2 id="why-title">A serious test for applied formalization</h2></div></div><div class="prose"><p>The Comprehensive Rules form a large evolving specification with dense cross-references, exceptions, timing, priority, replacement effects, and state-based actions. Natural-language rules that appear local often depend on definitions or transitions elsewhere in the document.</p><p>This makes the project more than a game exercise. It is a controlled setting for methods that also matter in industry: dependency management, specification drift, exception handling, and consistency across versions.</p></div></section>
+
+    <section aria-labelledby="method-title"><div class="section-heading"><div><p class="eyebrow">Method</p><h2 id="method-title">Graph first, formal layer second</h2></div></div><ol class="timeline">
+      <li><h3>Parse and identify rules</h3><p class="meta">Source layer</p><p>Preserve identifiers, sections, versions, definitions, and explicit cross-references.</p></li>
+      <li><h3>Build the dependency graph</h3><p class="meta">Structural layer</p><p>Make direct and indirect dependencies visible before committing to formal definitions.</p></li>
+      <li><h3>Define state and transitions</h3><p class="meta">Semantic layer</p><p>Represent game objects, zones, events, and state changes with explicit preconditions.</p></li>
+      <li><h3>State checkable properties</h3><p class="meta">Verification layer</p><p>Use the formal layer to study consistency, reachability, and interactions between rules.</p></li>
+    </ol></section>
+
+    <section aria-labelledby="goals-title"><div class="section-heading"><div><p class="eyebrow">Current boundaries</p><h2 id="goals-title">What the project claims today</h2></div></div><div class="two-column"><article class="panel"><h3>Established direction</h3><p>The project has a named scope and a dependency-first formalization plan for a versioned rules corpus.</p></article><article class="panel"><h3>Not yet claimed</h3><p>No complete formalization, global consistency theorem, or public verified corpus is claimed at this stage.</p></article></div></section>
+
+    <section><div class="cta"><div><p class="eyebrow">Status</p><h2>Work in progress</h2><p>The repository is not currently presented as a public release. This page records the research objective and method.</p></div><a class="button primary" href="contact.html">Discuss formalization work</a></div></section>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-wrap"><span>© 2026 Ayrton Porto</span><div class="footer-links"><a href="index.html#projects">All projects</a><a href="https://github.com/ayrtonporto">GitHub</a><a href="mailto:ayrporto@gmail.com">Email</a></div></div></footer>
+</body>
+</html>

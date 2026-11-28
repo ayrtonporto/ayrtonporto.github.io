@@ -1,319 +1,197 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayrton Porto | Mathematician &amp; AI Researcher</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayrton Porto | Research Engineer in Formal Methods</title>
+  <meta name="description" content="Research engineer building verifier-backed AI systems for autoformalization, evaluation, and applied formal verification.">
+  <link rel="canonical" href="https://ayrtonporto.github.io/">
+  <meta name="theme-color" content="#090d12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ayrton Porto | Research Engineer in Formal Methods">
+  <meta property="og:description" content="Verifier-backed AI, autoformalization, and applied formal verification.">
+  <meta property="og:url" content="https://ayrtonporto.github.io/">
+  <meta property="og:image" content="https://ayrtonporto.github.io/assets/profile_photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ayrton Porto | Research Engineer in Formal Methods">
+  <meta name="twitter:description" content="Verifier-backed AI, autoformalization, and applied formal verification.">
+  <meta name="twitter:image" content="https://ayrtonporto.github.io/assets/profile_photo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css">
   <link rel="icon" type="image/png" href="assets/ap_logo.png">
-  <style>
-    :root {
-      --bg-dark: #0B0C10;
-      --bg-card: #1F2833;
-      --accent-cyan: #66FCF1;
-      --accent-muted: #45A29E;
-      --text-main: #C5C6C7;
-      --text-header: #FFFFFF;
-      --border-color: #2e3d4d;
-      --font-serif: 'IBM Plex Serif', serif;
-      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
-      --container-width: 900px;
-      --spacing-unit: 1rem;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      font-family: var(--font-serif);
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      margin: 0;
-      line-height: 1.6;
-    }
-
-    h1, h2, h3, h4, .mono {
-      font-family: var(--font-mono);
-      color: var(--text-header);
-    }
-
-    a {
-      color: var(--accent-cyan);
-      text-decoration: none;
-      transition: all 0.2s ease;
-      position: relative;
-    }
-
-    a:hover {
-      color: var(--text-header);
-      text-shadow: 0 0 5px var(--accent-cyan);
-    }
-
-    header {
-      border-bottom: 1px solid var(--border-color);
-      padding: 2rem 0;
-      background: rgba(11, 12, 16, 0.95);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      backdrop-filter: blur(5px);
-    }
-
-    .container {
-      max-width: var(--container-width);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    .header-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    nav { display: flex; align-items: center; }
-
-    nav a, .dropbtn {
-      margin-left: 1.5rem;
-      font-family: var(--font-mono);
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--text-main);
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 0.5rem 0;
-    }
-
-    nav a:hover, .dropbtn:hover {
-      color: var(--accent-cyan);
-      text-shadow: 0 0 5px var(--accent-cyan);
-    }
-
-    .dropdown { position: relative; display: inline-block; }
-
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      top: 100%;
-      right: 0;
-      background-color: var(--bg-card);
-      min-width: 220px;
-      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.5);
-      z-index: 10;
-      border: 1px solid var(--accent-cyan);
-      border-radius: 4px;
-    }
-
-    .dropdown-content a {
-      color: var(--text-main);
-      padding: 12px 16px;
-      text-decoration: none;
-      display: block;
-      margin-left: 0;
-      border-bottom: 1px solid var(--border-color);
-    }
-
-    .dropdown-content a:last-child { border-bottom: none; }
-
-    .dropdown-content a:hover {
-      background-color: rgba(102, 252, 241, 0.1);
-      color: var(--text-header);
-    }
-
-    .dropdown:hover .dropdown-content { display: block; }
-
-    section {
-      padding: 4rem 0;
-      border-bottom: 1px solid var(--border-color);
-    }
-
-    .blog-post {
-      background: var(--bg-card);
-      padding: 2rem;
-      border-radius: 4px;
-      border-left: 3px solid var(--accent-cyan);
-      transition: transform 0.2s ease;
-    }
-
-    .blog-post:hover { transform: translateX(5px); }
-
-    .post-title { margin-top: 0; font-size: 1.8rem; }
-
-    #intro h2 { font-size: 2.5rem; margin-bottom: 1rem; }
-
-    .lead { font-size: 1.25rem; color: var(--text-header); }
-
-    .pipeline-list {
-      list-style: none;
-      padding: 0;
-      margin-top: 1.5rem;
-      border-left: 2px solid var(--accent-muted);
-      margin-left: 1rem;
-    }
-
-    .pipeline-item {
-      position: relative;
-      padding-left: 2rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .pipeline-item::before {
-      content: '';
-      position: absolute;
-      left: -9px;
-      top: 6px;
-      width: 16px;
-      height: 16px;
-      background: var(--bg-dark);
-      border: 2px solid var(--accent-cyan);
-      border-radius: 50%;
-      box-shadow: 0 0 5px var(--accent-cyan);
-    }
-
-    .pipeline-title {
-      font-weight: 700;
-      font-family: var(--font-mono);
-      display: block;
-      color: var(--accent-cyan);
-      margin-bottom: 0.3rem;
-    }
-
-    .project-btn {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.9rem;
-      text-decoration: none;
-      color: var(--accent-cyan);
-      border: 1px solid var(--accent-cyan);
-      padding: 0.8rem 1.5rem;
-      transition: all 0.2s ease;
-      background: transparent;
-      margin-right: 1rem;
-      margin-top: 1rem;
-    }
-
-    .project-btn:hover {
-      background: rgba(102, 252, 241, 0.1);
-      box-shadow: 0 0 10px var(--accent-cyan);
-      color: var(--text-header);
-    }
-
-    footer {
-      text-align: center;
-      padding: 3rem 0;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      color: var(--accent-muted);
-    }
-  </style>
 </head>
-
 <body>
-
-  <header>
-    <div class="container header-content">
-      <a href="index.html" class="logo"><img src="assets/ap_logo.png" alt="AP.log" class="logo-img"></a>
-      <nav>
-        <a href="profile.html">/profile</a>
-        <div class="dropdown">
-          <button class="dropbtn">/projects ▾</button>
-          <div class="dropdown-content">
-            <a href="project_avid.html">AVID Journal</a>
-            <a href="project_math.html">Math &amp; Lean 4</a>
-            <a href="project_mtg.html">ManaProof</a>
-          </div>
-        </div>
-        <a href="contact.html">/contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-current="page">
+        <img src="assets/ap_logo.png" alt="">
+        <span>ayrton.porto</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="profile.html">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cv" href="assets/cv_ayrton_porto.pdf">CV</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main">
+    <div class="container">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Research Engineer · Formal Methods</p>
+          <h1>Formal AI systems that can be checked.</h1>
+          <p class="hero-lead">I am a mathematician and research engineer building verifier-backed systems for autoformalization, evaluation, and applied formal verification.</p>
+          <div class="button-row">
+            <a class="button primary" href="#projects">View selected work</a>
+            <a class="button" href="assets/cv_ayrton_porto.pdf">Download CV</a>
+            <a class="button" href="mailto:ayrporto@gmail.com">Email me</a>
+          </div>
+          <ul class="tag-list" aria-label="Core tools">
+            <li>Lean 4</li>
+            <li>Coq / Rocq</li>
+            <li>Z3</li>
+            <li>Python</li>
+            <li>Solidity</li>
+            <li>Rust</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/profile_photo.jpg" alt="Portrait of Ayrton Porto">
+        </div>
+      </section>
 
-    <!-- Profile Summary Section -->
-    <section id="whoami" class="dashboard-section">
-      <h2 class="mono">&gt; ./whoami</h2>
-      <div class="bio-container">
-        <div class="bio-text">
-          <p class="lead">Mathematician — Licenciatura in Mathematical Sciences, UNICEN (Dec 2025).<br>
-            <span style="font-size:1rem; color: var(--text-main);">5-year degree, equivalent to a combined B.S. + M.S. &nbsp;|&nbsp; GPA: 9.41/10.00</span>
-          </p>
-          <p style="color: var(--text-main);">Focusing on Autoformalization, Formal Methods, and AI Safety. Apart Research Fellow — Secure Program Synthesis Fellowship (2026).</p>
-          <a href="profile.html" class="project-btn">[GO TO PROFILE -&gt;]</a>
+      <section aria-labelledby="focus-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Current focus</p>
+            <h2 id="focus-title">Research and engineering</h2>
+          </div>
+          <p>I combine proof assistants, SMT solvers, and LLM-driven pipelines. Formal outputs are evaluated with kernels and solvers, not model judgment alone.</p>
         </div>
-        <div class="bio-image">
-          <img src="assets/profile_photo.jpg" alt="Ayrton Porto">
+        <div class="focus-grid">
+          <article class="panel">
+            <h3>Autoformalization</h3>
+            <p>Translating mathematical text into formal statements while separating compilation success from semantic fidelity.</p>
+          </article>
+          <article class="panel">
+            <h3>Verifier-backed evaluation</h3>
+            <p>Designing benchmarks and metrics whose results are checked by proof assistants and solvers.</p>
+          </article>
+          <article class="panel">
+            <h3>Applied verification</h3>
+            <p>Turning properties of real software into executable specifications and solver obligations.</p>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Project Summaries Section -->
-    <section id="projects" class="dashboard-section">
-      <h2 class="mono">&gt; ./ls -projects</h2>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">Projects</h2>
+          </div>
+          <p>Active projects spanning mathematical formalization, benchmark design, commercial verification, and data products.</p>
+        </div>
 
-      <!-- AVID Journal Card -->
-      <div class="dashboard-card">
-        <div class="card-content">
-          <h3 class="mono card-title">AVID Journal</h3>
-          <p>An automated novelty-assessment instrument for formalized mathematics. Built on Lean 4 and mathlib, it measures whether a theorem is genuinely new — distinguishing rediscovery from real novelty across three independent dimensions.</p>
-          <a href="project_avid.html" class="read-more">[Explore Project]</a>
-        </div>
-        <div class="card-image-wrapper">
-          <img src="assets/avid_poster.png" alt="AVID Project" class="card-image">
-        </div>
-      </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div>
+              <span class="tag">Deployed</span>
+              <h3>AViD Journal</h3>
+              <p>An end-to-end pipeline that formalizes mathematical papers in Lean 4 and evaluates existence, non-triviality, and structural proof distance against Mathlib and the literature.</p>
+              <ul class="tag-list">
+                <li>Lean 4</li>
+                <li>Mathlib</li>
+                <li>FastAPI</li>
+                <li>LLM orchestration</li>
+              </ul>
+              <div class="button-row">
+                <a class="button primary" href="project_avid.html">Project details</a>
+                <a class="button" href="https://avidjournal.com.ar">Project site</a>
+                <a class="button" href="https://arxiv.org/abs/2608.14669">Preprint</a>
+              </div>
+            </div>
+            <div class="project-image">
+              <img src="assets/avid_poster.png" alt="AViD Journal research poster">
+            </div>
+          </article>
 
-      <!-- Math &amp; Lean 4 Card -->
-      <div class="dashboard-card reverse">
-        <div class="card-content">
-          <h3 class="mono card-title">Math &amp; Lean 4</h3>
-          <p>Formalizing my Licenciatura thesis on distributive lattice duality in Lean 4. Part of a larger effort to digitize 20th-century order theory for AI-driven proof search.</p>
-          <a href="project_math.html" class="read-more">[Explore Project]</a>
-        </div>
-        <div class="card-image-wrapper">
-          <img src="assets/lean_code.png" alt="Math &amp; Lean 4" class="card-image">
-        </div>
-      </div>
+          <article class="project-card">
+            <div class="project-visual"><code>specification → solver → evidence</code></div>
+            <span class="tag">Industrial</span>
+            <h3>Applied Formalization and Verification</h3>
+            <p>Commercial Solidity and Rust properties translated into executable specifications and solver obligations using Certora, Halmos, SMTChecker, and Z3.</p>
+            <a class="project-link" href="project_applied_verification.html">Read case study →</a>
+          </article>
 
-      <!-- ManaProof Card -->
-      <div class="dashboard-card">
-        <div class="card-content">
-          <h3 class="mono card-title">ManaProof</h3>
-          <p>Data-driven Magic: The Gathering venture — builds optimized Commander decks from card collections using data science and sells them ready-to-play. Presented as evidence of production data-engineering and automation skills.</p>
-          <a href="project_mtg.html" class="read-more">[Explore Project]</a>
-        </div>
-        <div class="card-image-wrapper">
-          <img src="assets/manaproof_logo.jpeg" alt="ManaProof" class="card-image">
-        </div>
-      </div>
+          <article class="project-card">
+            <div class="project-visual"><code>Lean ↔ Rocq ↔ TLA+ ↔ Dafny</code></div>
+            <span class="tag">Apart Research</span>
+            <h3>BabelBench</h3>
+            <p>A cross-paradigm benchmark for whether language models preserve logical meaning when translating theorems between formal systems.</p>
+            <a class="project-link" href="project_babelbench.html">Read project overview →</a>
+          </article>
 
-    </section>
+          <article class="project-card">
+            <div class="project-visual"><code>rules → dependency graph → formal layer</code></div>
+            <span class="tag">Active research</span>
+            <h3>State-Based Axioms</h3>
+            <p>Formalizing a large, versioned, and densely cross-referenced rule system, beginning with an explicit dependency graph.</p>
+            <a class="project-link" href="project_state_axioms.html">Read project overview →</a>
+          </article>
 
+          <article class="project-card">
+            <div class="project-visual"><code>inventory + demand → buildable decks</code></div>
+            <span class="tag">Product</span>
+            <h3>ManaProof</h3>
+            <p>A data pipeline and supplier-facing scanner used to match card stock against demand and produce more than 250 automated decklists.</p>
+            <a class="project-link" href="project_mtg.html">Read product overview →</a>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="credentials-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2 id="credentials-title">Research foundation</h2>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat"><strong>9.41 / 10</strong><span>UNICEN mathematics GPA</span></div>
+          <div class="stat"><strong>5-year degree</strong><span>Licenciatura in Mathematical Sciences</span></div>
+          <div class="stat"><strong>2026</strong><span>Apart Research Fellowship</span></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="cta">
+          <div>
+            <p class="eyebrow">Open to opportunities</p>
+            <h2>Research engineering and funded PhD positions</h2>
+            <p>Available for roles in formal methods, verifier-backed AI, and autoformalization. Open to relocation.</p>
+          </div>
+          <a class="button primary" href="contact.html">Get in touch</a>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <a href="#" class="back-to-top mono">[RETURN TO ROOT]</a>
-
-  <footer>
-    <div class="container" style="text-align: center;">
-      <p style="margin-bottom: 0.5rem;">
-                <a href="https://github.com/ayrtonporto" target="_blank">[GitHub]</a>
-        &nbsp;&nbsp;
-        <a href="https://x.com/AyrPorto" target="_blank">[Twitter]</a>
-        &nbsp;&nbsp;
-        <a href="https://www.linkedin.com/in/ayrporto/" target="_blank">[LinkedIn]</a>
-        &nbsp;&nbsp;
-        <a href="mailto:ayrporto@gmail.com">[Email]</a>
-      </p>
-      <p class="mono">EOF | &copy; 2026 Ayrton Porto</p>
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Ayrton Porto</span>
+      <div class="footer-links">
+        <a href="https://github.com/ayrtonporto">GitHub</a>
+        <a href="https://x.com/AyrPorto">X</a>
+        <a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a>
+        <a href="mailto:ayrporto@gmail.com">Email</a>
+      </div>
     </div>
   </footer>
-
 </body>
-
 </html>

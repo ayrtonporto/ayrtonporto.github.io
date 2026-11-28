@@ -1,215 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Profile | Ayrton Porto</title>
+  <meta name="description" content="Ayrton Porto is a mathematician and research engineer working on formal methods, verifier-backed AI, and autoformalization.">
+  <link rel="canonical" href="https://ayrtonporto.github.io/profile.html">
+  <meta name="theme-color" content="#090d12">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Profile | Ayrton Porto">
+  <meta property="og:description" content="Research engineer in formal methods, verifier-backed AI, and autoformalization.">
+  <meta property="og:url" content="https://ayrtonporto.github.io/profile.html">
+  <meta property="og:image" content="https://ayrtonporto.github.io/assets/profile_photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Profile | Ayrton Porto">
+  <meta name="twitter:description" content="Research engineer in formal methods, verifier-backed AI, and autoformalization.">
+  <meta name="twitter:image" content="https://ayrtonporto.github.io/assets/profile_photo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css">
   <link rel="icon" type="image/png" href="assets/ap_logo.png">
-  <style>
-    :root {
-      --bg-dark: #0B0C10;
-      --bg-card: #1F2833;
-      --accent-cyan: #66FCF1;
-      --accent-muted: #45A29E;
-      --text-main: #C5C6C7;
-      --text-header: #FFFFFF;
-      --border-color: #2e3d4d;
-      --font-serif: 'IBM Plex Serif', serif;
-      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
-      --container-width: 900px;
-    }
-  </style>
 </head>
-
 <body>
-
-  <header>
-    <div class="container header-content">
-      <a href="index.html" class="logo"><img src="assets/ap_logo.png" alt="AP.log" class="logo-img"></a>
-      <nav>
-        <a href="profile.html">/profile</a>
-        <div class="dropdown">
-          <button class="dropbtn">/projects ▾</button>
-          <div class="dropdown-content">
-            <a href="project_avid.html">AVID Journal</a>
-            <a href="project_math.html">Math &amp; Lean 4</a>
-            <a href="project_mtg.html">ManaProof</a>
-          </div>
-        </div>
-        <a href="contact.html">/contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img src="assets/ap_logo.png" alt=""><span>ayrton.porto</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="profile.html" aria-current="page">Profile</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cv" href="assets/cv_ayrton_porto.pdf">CV</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main">
+    <div class="container">
+      <section class="page-hero project-hero">
+        <div>
+          <p class="eyebrow">Profile</p>
+          <h1>Mathematics, formal methods, and systems that produce checkable evidence.</h1>
+          <p class="page-lead">I build research and engineering tools at the boundary of proof assistants, SMT solving, and language-model pipelines.</p>
+          <div class="button-row">
+            <a class="button primary" href="assets/cv_ayrton_porto.pdf">Download CV</a>
+            <a class="button" href="mailto:ayrporto@gmail.com">Email me</a>
+          </div>
+        </div>
+        <div class="hero-photo"><img src="assets/congress_photo.jpg" alt="Ayrton Porto at a mathematics conference"></div>
+      </section>
 
-      <!-- Who Am I Section -->
-      <section id="about">
-        <h2 class="mono">&gt; ./whoami</h2>
-        <div class="dashboard-card" style="margin-bottom: 0;">
-          <div class="card-content">
-            <p class="lead" style="color: var(--text-header); font-size: 1.25rem;">
-              Mathematician | AI &amp; Formal Methods Researcher
-            </p>
-            <p>
-              I hold a <strong>Licenciatura in Mathematical Sciences</strong> from UNICEN, Argentina
-              (GPA: 9.41/10.00) — a 5-year degree equivalent to a combined B.S. + M.S.
-              I am currently seeking a PhD position in AI and formal methods.
-            </p>
-            <p>
-              My research focuses on <strong>Autoformalization</strong>: bridging the gap between
-              natural language mathematics and formal verification systems such as Lean 4 and Coq,
-              with applications to AI safety. I am also interested in machine learning verification
-              and the broader intersection of large language models with automated theorem proving.
-            </p>
-          </div>
-          <div class="card-image-wrapper">
-            <img src="assets/congress_photo.jpg" alt="Ayrton at Congress" class="card-image">
-          </div>
+      <section aria-labelledby="about-title">
+        <div class="section-heading"><div><p class="eyebrow">About</p><h2 id="about-title">Research engineer with a mathematical foundation</h2></div></div>
+        <div class="prose">
+          <p>I am a mathematician and research engineer building verifier-backed AI systems for autoformalization, evaluation, and applied formal verification. My work asks a practical question: how can generated formal artifacts be tested with proof kernels and solvers, rather than accepted on model judgment alone?</p>
+          <p>I hold a five-year Licenciatura in Mathematical Sciences from UNICEN, Argentina, with a GPA of 9.41/10. My current work spans mathematical formalization in Lean 4, cross-paradigm proof translation, and executable specifications for real software.</p>
         </div>
       </section>
 
-      <!-- CV Section -->
-      <section id="cv">
-        <h2 class="mono">&gt; ./cv --display</h2>
-        <div class="pdf-container">
-          <object data="assets/cv_ayrton_porto.pdf" type="application/pdf" width="100%" height="800px">
-            <p style="text-align: center; padding: 2rem;">
-              <span class="mono">Unable to display PDF file.</span><br><br>
-              <a href="assets/cv_ayrton_porto.pdf" class="project-btn">
-                [DOWNLOAD CV_AYRTON_PORTO.PDF]
-              </a>
-            </p>
-          </object>
+      <section aria-labelledby="experience-title">
+        <div class="section-heading"><div><p class="eyebrow">Experience</p><h2 id="experience-title">Current roles and selected work</h2></div></div>
+        <ol class="timeline">
+          <li><h3>Apart Research Fellow</h3><p class="meta">Secure Program Synthesis Fellowship · 2026 to present</p><p>Developing BabelBench, a benchmark for semantic fidelity in translations across Lean 4, Coq/Rocq, TLA+, and Dafny.</p></li>
+          <li><h3>Researcher, Nodo Serrano</h3><p class="meta">September 2025 to present</p><p>Research and technical work in formal methods. This relationship included a confidential commercial verification engagement from September to November 2026 involving Solidity, Rust, executable specifications, and SMT-based tools.</p></li>
+          <li><h3>Research Engineer, AViD Journal</h3><p class="meta">2025 to present</p><p>Building and deploying a Lean 4 pipeline for formalizing mathematical papers and evaluating existence, non-triviality, and structural proof distance.</p></li>
+          <li><h3>Teaching Assistant, UNICEN</h3><p class="meta">2023 to present</p><p>Supporting university-level mathematics teaching alongside research and engineering work.</p></li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="research-title">
+        <div class="section-heading"><div><p class="eyebrow">Research output</p><h2 id="research-title">Publication and mathematical background</h2></div></div>
+        <div class="two-column">
+          <article class="panel publication"><span class="year">2026</span><div><h3>AViD Journal</h3><p>Preprint describing a verifier-backed pipeline for assessing novelty in formalized mathematics.</p><a href="https://arxiv.org/abs/2608.14669">arXiv:2608.14669 →</a></div></article>
+          <article class="panel"><h3>Licenciatura thesis</h3><p>Dualities for bounded distributive lattices with normal operators. The thesis develops a mathematical foundation for ongoing Lean 4 formalization work.</p><div class="button-row"><a class="button" href="project_math.html">Research background</a><a class="button" href="assets/thesis_ayrton_porto.pdf">Read thesis</a></div></article>
         </div>
       </section>
 
-      <!-- Professional Details Section -->
-      <section id="details">
-
-        <h3 class="mono section-title" style="margin-top: 0;">&gt;&gt; ./stack --list</h3>
-        <div class="tech-grid">
-          <span class="tech-item mono">Python</span>
-          <span class="tech-item mono">Lean 4</span>
-          <span class="tech-item mono">Coq</span>
-          <span class="tech-item mono">PyTorch</span>
-          <span class="tech-item mono">TensorFlow</span>
-          <span class="tech-item mono">Pandas</span>
-          <span class="tech-item mono">Scikit-learn</span>
-          <span class="tech-item mono">C++</span>
-          <span class="tech-item mono">MATLAB</span>
-          <span class="tech-item mono">LaTeX</span>
-          <span class="tech-item mono">Git</span>
-        </div>
-
-        <h3 class="mono section-title">&gt;&gt; ./awards --list</h3>
-        <ul class="pipeline-list" style="border-left-style: dashed; border-left-color: #CCCCCC;">
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">Santander Open Academy Scholarship</span>
-            Academic Merit Award — 2024
-          </li>
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">CIN Scholarship for Scientific Vocations</span>
-            National Research Council, Argentina — 2023–2025
-          </li>
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">IMPA Summer Fellow</span>
-            Instituto de Matemática Pura e Aplicada, Rio de Janeiro, Brazil — 2023
-          </li>
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">Honorable Mention — OMA</span>
-            Argentine Mathematical Olympiad, National Competition — 2017 &amp; 2019
-          </li>
-        </ul>
-
-        <h3 class="mono section-title">&gt;&gt; ./publications --list</h3>
-        <ul class="pipeline-list" style="border-left-style: dashed; border-left-color: #CCCCCC;">
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">[Poster] AViD Journal</span>
-            Primavera Deep Learning Conference, Buenos Aires, Argentina — 2025
-          </li>
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">[Presentation] Multivariate integration using space-filling curves</span>
-            XII Mar y Sierras, Chapadmalal, Argentina — 2023
-          </li>
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">[Workshop Paper] Oil Slick Detection using Ensemble Methods and Deep Learning</span>
-            TAMI VII Workshop, University of Buenos Aires — 2026 <em style="color:#888;">(in preparation)</em>
-          </li>
-        </ul>
-
-        <h3 class="mono section-title">&gt;&gt; ./experiments --current</h3>
-        <p>
-          Currently developing <strong>AViD Journal</strong>, a novelty-assessment instrument for
-          formalized mathematics. Built on Lean 4 and mathlib, it evaluates whether a theorem is
-          genuinely new across three dimensions: existence (has it been proven before?),
-          triviality (can standard tactics close it?), and proof distance (how different is the
-          argument?). Separately, I am formalizing my Licenciatura thesis on distributive
-          lattice duality in Lean 4.
-        </p>
-
-        <h3 class="mono section-title">&gt;&gt; ./fellowships --list</h3>
-        <ul class="pipeline-list" style="border-left-style: dashed; border-left-color: #CCCCCC;">
-          <li class="pipeline-item">
-            <span class="pipeline-title" style="color:#CCCCCC;">Apart Research — Secure Program Synthesis Fellowship</span>
-            Fellow Researcher, 2026. Developing fidelity metrics for cross-paradigm proof translation (BabelBench).
-          </li>
-        </ul>
-
-        <h3 class="mono section-title">&gt;&gt; ./mission --target</h3>
-        <p>
-          My long-term goal is to contribute to AI systems capable of formally verifying and
-          discovering mathematical knowledge — making the full corpus of mathematics
-          machine-checkable, searchable, and accessible to proof-search algorithms.
-        </p>
-
-      </section>
-
-      <!-- Gallery Section -->
-      <section id="gallery">
-        <h2 class="mono">&gt; ./gallery --personal</h2>
-        <div class="gallery-grid">
-          <div class="gallery-item">
-            <img src="assets/photo_personal_1.jpg" alt="Personal Photo 1"
-              onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'img-placeholder mono\'>[IMG: photo_personal_1.jpg]</div>'">
-          </div>
-          <div class="gallery-item">
-            <img src="assets/photo_personal_2.jpg" alt="Personal Photo 2"
-              onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'img-placeholder mono\'>[IMG: photo_personal_2.jpg]</div>'">
-          </div>
-          <div class="gallery-item">
-            <img src="assets/photo_personal_3.jpg" alt="Personal Photo 3"
-              onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'img-placeholder mono\'>[IMG: photo_personal_3.jpg]</div>'">
-          </div>
+      <section aria-labelledby="education-title">
+        <div class="section-heading"><div><p class="eyebrow">Education and recognition</p><h2 id="education-title">Training</h2></div></div>
+        <div class="two-column">
+          <article class="panel"><h3>Licenciatura in Mathematical Sciences</h3><p>Universidad Nacional del Centro de la Provincia de Buenos Aires, 2020 to 2025.</p><p><strong>GPA: 9.41/10</strong></p></article>
+          <article class="panel"><h3>Selected recognition</h3><ul class="plain-list"><li>CIN Scholarship for Scientific Vocations, 2023 to 2025</li><li>Santander Open Academy academic merit scholarship, 2024</li><li>IMPA Summer Fellow, 2023</li><li>Argentine Mathematical Olympiad honorable mention, 2017 and 2019</li></ul></article>
         </div>
       </section>
 
+      <section aria-labelledby="stack-title">
+        <div class="section-heading"><div><p class="eyebrow">Technical stack</p><h2 id="stack-title">Tools used in current work</h2></div><p>Placed after the work itself so that the projects provide context for each tool.</p></div>
+        <div class="stack-grid" aria-label="Technical skills"><span>Lean 4</span><span>Mathlib</span><span>Coq / Rocq</span><span>TLA+</span><span>Dafny</span><span>Z3</span><span>Certora CVL</span><span>Halmos</span><span>Solidity SMTChecker</span><span>Python</span><span>Rust</span><span>Solidity</span><span>Git</span><span>LaTeX</span></div>
+      </section>
+    </div>
   </main>
 
-  <a href="#" class="back-to-top mono">[RETURN TO ROOT]</a>
-
-  <footer>
-    <div class="container" style="text-align: center;">
-      <p style="margin-bottom: 0.5rem;">
-                <a href="https://github.com/ayrtonporto" target="_blank">[GitHub]</a>
-        &nbsp;&nbsp;
-        <a href="https://x.com/AyrPorto" target="_blank">[Twitter]</a>
-        &nbsp;&nbsp;
-        <a href="https://www.linkedin.com/in/ayrporto/" target="_blank">[LinkedIn]</a>
-        &nbsp;&nbsp;
-        <a href="mailto:ayrporto@gmail.com">[Email]</a>
-      </p>
-      <p class="mono" style="color: var(--accent-muted); font-size: 0.8rem;">EOF | &copy; 2026 Ayrton Porto</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><div class="container footer-wrap"><span>© 2026 Ayrton Porto</span><div class="footer-links"><a href="https://github.com/ayrtonporto">GitHub</a><a href="https://x.com/AyrPorto">X</a><a href="https://www.linkedin.com/in/ayrporto/">LinkedIn</a><a href="mailto:ayrporto@gmail.com">Email</a></div></div></footer>
 </body>
-
 </html>
